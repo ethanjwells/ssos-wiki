@@ -1,0 +1,73 @@
+site_name: SSOS — Organizational Inspiration
+site_description: Organizational frameworks and practices inspiring the Sacred Secular Operating System
+
+theme:
+  name: material
+  features:
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - toc.follow
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: deep purple
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      primary: indigo
+      accent: deep purple
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+
+nav:
+  - Home: index.md
+  - Organizational Inspiration:
+    - Overview: organizational-inspiration/index.md
+    - Reinventing Organizations:
+      - Essential Reference: organizational-inspiration/reinventing-organizations/essential-reference.md
+      - Comprehensive Research: organizational-inspiration/reinventing-organizations/research.md
+    - Enspiral:
+      - Essential Reference: organizational-inspiration/enspiral/essential-reference.md
+      - Comprehensive Research: organizational-inspiration/enspiral/research.md
+    - Sociocracy:
+      - Essential Reference: organizational-inspiration/sociocracy/essential-reference.md
+      - Comprehensive Research: organizational-inspiration/sociocracy/research.md
+    - Holacracy:
+      - Essential Reference: organizational-inspiration/holacracy/essential-reference.md
+      - Comprehensive Research: organizational-inspiration/holacracy/research.md
+    - Topics:
+      - Decision-Making: organizational-inspiration/topics/decision-making.md
+      - Conflict Resolution: organizational-inspiration/topics/conflict-resolution.md
+      - Compensation & Pay: organizational-inspiration/topics/compensation-and-pay.md
+      - Organizational Structure: organizational-inspiration/topics/organizational-structure.md
+      - Roles & Leadership: organizational-inspiration/topics/roles-and-leadership.md
+      - Meetings & Practices: organizational-inspiration/topics/meetings-and-practices.md
+      - Onboarding & Membership: organizational-inspiration/topics/onboarding-and-membership.md
+      - Culture & Wholeness: organizational-inspiration/topics/culture-and-wholeness.md
+      - Transparency & Information Flow: organizational-inspiration/topics/transparency-and-information-flow.md
+      - Purpose & Strategy: organizational-inspiration/topics/purpose-and-strategy.md
+      - Scaling: organizational-inspiration/topics/scaling.md
+      - Board & Ownership: organizational-inspiration/topics/board-and-ownership.md
+      - Budgeting & Financial Model: organizational-inspiration/topics/budgeting-and-financial-model.md
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+  - tables
+  - toc:
+      permalink: true
+  - attr_list
+  - md_in_html
